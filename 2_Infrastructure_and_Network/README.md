@@ -6,6 +6,12 @@ This directory contains the engineering documentation and configuration details 
 
 ---
 
+## 🗺️ Enterprise Network Topology
+
+![Enterprise Network Topology](./network_topology.png)
+
+---
+
 ## 📊 VLAN Segmentation & Logical Addressing (`10.<VLAN>.0.0/24`)
 
 | VLAN ID | Zone Name | Gateway / Subnet | DHCP Pool | Security Purpose |
@@ -37,4 +43,3 @@ This directory contains the engineering documentation and configuration details 
 * **Layer 2 Hardening:** Native VLAN `444`, `switchport nonegotiate`, VTP `Transparent` mode, strict trunk VLAN pruning, **Port Security** (`max 1`, `sticky`, `shutdown`), **BPDU Guard**, and **DHCP Snooping** (trusting only the FortiGate uplink).
 * **Physical Port Lockdown:** All unused ports administratively `shutdown` and isolated inside `VLAN 444`.
 * **Management Plane Security:** **SSHv2** (`2048-bit` RSA), Telnet & HTTP/HTTPS disabled, Privilege 15 encrypted **Break-Glass** accounts, `5-min` idle timeout, and legal login banner.
-
