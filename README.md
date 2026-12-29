@@ -1,11 +1,6 @@
 # 🛡️ AI-Driven Secure Enterprise Infrastructure and Monitoring
-![Wazuh SIEM](https://shields.io)
-![Python](https://shields.io)
-![Streamlit](https://shields.io)
-![Windows Server](https://shields.io)
-![Kali Linux](https://shields.io)
-![Machine Learning](https://shields.io)
 
+> **`Wazuh SIEM`** • **`Python 3.x`** • **`Streamlit`** • **`Windows Server & AD DS`** • **`PNETLab`** • **`Kali Linux`** • **`XGBoost / Random Forest`**
 
 ---
 
@@ -17,7 +12,7 @@ This project aims to build a complete, functioning enterprise security environme
 ## 🏗️ System Architecture
 > *High-level architecture integrating Enterprise Network, Active Directory, Honeypot Deception, Wazuh SIEM, and AI Detection Dashboard.*
 
-![System Architecture Diagram](0_System_Design_and_Diagrams/SOC_Architecture_Diagram.png)
+* 📄 **[View Full Architecture & UML Diagrams](./0_System_Design_and_Diagrams)**
 
 ---
 
